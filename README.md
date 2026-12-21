@@ -97,8 +97,4 @@ A native WeChat Mini Program and FastAPI backend for turtle conservation, with o
 
 - **GitHub:** [@Rachellwell](https://github.com/Rachellwell)
 - **Project issues:** [AeroEye](https://github.com/Rachellwell/aeroeye-bird-conservation/issues) · [TurtleEye-Web](https://github.com/Rachellwell/turtleeye-conservation/issues) · [ChuniDeck](https://github.com/Rachellwell/ChuniDeck/issues)
-- **Email:** to be added
-- **LinkedIn:** to be added
-- **Website:** to be added
-
-<!-- TODO(owner): replace the three "to be added" markers with public contact links, or remove those lines. -->
+- **Email:** [tanghx0822@outlook.com](mailto:tanghx0822@outlook.com)
