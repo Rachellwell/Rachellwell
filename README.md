@@ -80,7 +80,6 @@ class Rachellwell:
 
 <div align="center">
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=Rachellwell&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;include_all_commits=true&amp;locale=cn" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rachellwell&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true&amp;langs_count=8&amp;locale=cn" alt="Top languages" />
 </div>
 
 <div align="center">
