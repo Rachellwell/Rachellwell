@@ -22,7 +22,6 @@
   <img alt="WeChat Mini Program" src="https://img.shields.io/badge/WeChat_Mini_Program-1565C0?style=flat-square&logo=wechat&logoColor=white" />
   <img alt="SQLite" src="https://img.shields.io/badge/SQLite-00695C?style=flat-square&logo=sqlite&logoColor=white" />
   <img alt="ONNX" src="https://img.shields.io/badge/ONNX-00695C?style=flat-square&logo=onnx&logoColor=white" />
-  <img alt="HTML / CSS" src="https://img.shields.io/badge/HTML_%2F_CSS-1565C0?style=flat-square&logo=html5&logoColor=white" />
 </p>
 
 ---
