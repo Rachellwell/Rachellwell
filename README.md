@@ -8,6 +8,16 @@
 
 > **Code-only by default.** Both conservation repositories are open source and ship no real observation data, model weights, GPS coordinates, or personal information.
 
+<p align="center">
+  <a href="https://github.com/Rachellwell/aeroeye-bird-conservation">
+    <img src="promo/aeroeye-demo.gif" alt="AeroEye local demo: simulated image, birdsong, and video predictions" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <sub><b>30-second AeroEye demo</b> (simulated data) · <a href="https://github.com/Rachellwell/aeroeye-bird-conservation">AeroEye code</a> · <a href="https://github.com/Rachellwell/turtleeye-conservation">TurtleEye code</a></sub>
+</p>
+
 ---
 
 ## 🛠️ Tech stack
