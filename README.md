@@ -1,26 +1,24 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.png" />
-  <img src="assets/hero-light.png" alt="Rachellwell — 写应用，也写固件。右侧是海龟幼体破壳与铜色电路走线交织的标本插画。" width="100%" />
+  <img src="assets/hero-light.png" alt="Rachellwell — 写应用，也写固件。右侧是扁平卡通风格的笔记本电脑、游戏手柄和手机小角色。" width="100%" />
 </picture>
 
-你好，我是 **Rachellwell**。写全栈应用，也写嵌入式固件——把想法做成能跑起来的东西。
+你好，我是 **Rachellwell**。写全栈应用，也写嵌入式固件——喜欢把想法做成能跑起来的小东西。
 
-最近在做的，是给龟蛋和幼体用的识别工具 **TurtleEye**，以及让 CHUNITHM 手台更好用的 **ChuniDeck**。
-
-## 在做的事
+## 最近在做
 
 <a href="https://github.com/Rachellwell/ChuniDeck">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/chunideck-dark.png" />
     <source media="(prefers-color-scheme: light)" srcset="assets/chunideck-light.png" />
-    <img src="assets/chunideck-light.png" alt="ChuniDeck：为 CHUNITHM 手台打造的 RP2040 固件，提供 32 通道触摸、6 路 Air 感应、NKRO HID 键盘、WS2812 灯效与单文件 Web Serial 控制台。左侧为控制台预览。" width="100%" />
+    <img src="assets/chunideck-light.png" alt="ChuniDeck：扁平卡通风格的黄色手柄插画，带有彩色触摸灯条、按键和笑脸。" width="100%" />
   </picture>
 </a>
 
 ### ChuniDeck
 
-为 CHUNITHM 手台打造的 RP2040 固件。触摸、Air 感应、HID 键盘、灯效与 Web 配置都在同一个仓库里。
+为 CHUNITHM 手台打造的 RP2040 固件。触摸、Air 感应、HID 键盘、灯效和 Web 配置都放在同一个仓库里。
 
 - 32 通道电容触摸，6 路 Air 感应；支持 Normal / 4K / 6K 三种输入模式
 - NKRO HID 键盘、WS2812 灯效（31 颗逻辑灯，兼容 16 灯手台）、Windows HID LampArray
@@ -31,7 +29,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/turtleeye-dark.png" />
   <source media="(prefers-color-scheme: light)" srcset="assets/turtleeye-light.png" />
-  <img src="assets/turtleeye-light.png" alt="TurtleEye 玳眼智孵：龟蛋与幼体智能识别小程序。右侧是龟蛋与破壳幼体的标本插画，幼体框在取景框中。" width="100%" />
+  <img src="assets/turtleeye-light.png" alt="TurtleEye 玳眼智孵：扁平卡通风格的相机、手机取景框和照片卡片插画。" width="100%" />
 </picture>
 
 ### TurtleEye · 玳眼智孵
@@ -44,10 +42,10 @@
 
 ## 常用工具
 
-- **应用**：Python、FastAPI、SQLite、MySQL、JavaScript、微信小程序
-- **固件**：C / C++、RP2040、Pico SDK、TinyUSB、CMake
-- **工具**：Git、GitHub、Linux、VS Code
-- **在学**：Flutter、数据分析
+- **写应用**：`Python` `FastAPI` `SQLite` `MySQL` `JavaScript` `微信小程序`
+- **写固件**：`C` `C++` `RP2040` `Pico SDK` `TinyUSB` `CMake`
+- **日常**：`Git` `GitHub` `Linux` `VS Code`
+- **在学**：`Flutter` `数据分析`
 
 ---
 
